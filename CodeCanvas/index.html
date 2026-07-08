@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeCanvas — Open-Source Frontend Toolkit</title>
+  <meta name="description" content="An open-source collection of reusable UI components, mini projects, CSS animations, JavaScript utilities, code snippets, and learning resources for frontend developers." />
+  <meta name="keywords" content="frontend, UI components, CSS animations, JavaScript, code snippets, open source, web development" />
+  <meta name="author" content="CodeCanvas" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CodeCanvas — Open-Source Frontend Toolkit" />
+  <meta property="og:description" content="Reusable UI components, mini projects, animations, utilities, and learning resources." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='system-ui'>C</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       Header
+       ============================================ -->
+  <header class="header" id="top">
+    <div class="container">
+      <!-- Logo -->
+      <a href="#top" class="logo" aria-label="CodeCanvas Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        </span>
+        CodeCanvas
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#categories">Categories</a>
+        <a href="#latest">Latest</a>
+        <a href="#snippets">Snippets</a>
+        <a href="#resources">Resources</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <span class="icon-sun">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </span>
+          <span class="icon-moon" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+        </button>
+
+        <!-- GitHub -->
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="github-link" aria-label="View on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+    <a href="#features">Features</a>
+    <a href="#categories">Categories</a>
+    <a href="#latest">Latest</a>
+    <a href="#snippets">Snippets</a>
+    <a href="#resources">Resources</a>
+    <a href="#about">About</a>
+  </div>
+
+  <main>
+    <!-- ============================================
+         Hero Section
+         ============================================ -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <span class="hero-badge">✦ Open-Source Frontend Toolkit</span>
+
+        <h1>Build Beautiful Interfaces<br><span class="gradient-text">With CodeCanvas</span></h1>
+
+        <p class="hero-subtitle">
+          A growing collection of reusable UI components, mini projects, CSS animations,
+          JavaScript utilities, code snippets, and curated learning resources — all in one place.
+        </p>
+
+        <!-- Search -->
+        <div class="search-container">
+          <span class="search-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </span>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search components, snippets, resources…"
+            aria-label="Search CodeCanvas"
+          />
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">10+</span>
+            <span class="stat-label">Components</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">9+</span>
+            <span class="stat-label">Mini Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">6+</span>
+            <span class="stat-label">Animations</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Free &amp; Open Source</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Features Section
+         ============================================ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Why CodeCanvas?</span>
+          <h2>Built for Developers</h2>
+          <p>Everything you need to build, learn, and ship beautiful frontends faster.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Open Source</h3>
+            <p>Completely free and open source under the MIT License. Fork, modify, and use in any project.</p>
+          </div>
+          <!-- Feature 2 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </div>
+            <h3>Modular Design</h3>
+            <p>Every component, snippet, and utility is self-contained. Copy what you need without extra baggage.</p>
+          </div>
+          <!-- Feature 3 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h3>Fully Responsive</h3>
+            <p>Every component is tested on mobile, tablet, and desktop. Pixel-perfect at every breakpoint.</p>
+          </div>
+          <!-- Feature 4 -->
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h3>Well Documented</h3>
+            <p>Clean code with meaningful comments. Easy to understand, easy to extend, easy to maintain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Categories Section
+         ============================================ -->
+    <section class="section searchable-section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Explore</span>
+          <h2>Browse by Category</h2>
+          <p>Dive into curated collections of frontend resources organised by type.</p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- UI Components -->
+          <article class="category-card searchable" data-keywords="ui components buttons cards navbar hero sections pricing footers forms accordions modals loaders">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </div>
+            <h3>UI Components</h3>
+            <p>Buttons, Cards, Navbar, Hero Sections, Pricing Cards, Footers, Forms, Accordions, Modals, and Loaders.</p>
+            <span class="category-count">10 items</span>
+          </article>
+
+          <!-- Mini Projects -->
+          <article class="category-card searchable" data-keywords="mini projects calculator weather app todo stopwatch clock password generator qr quiz notes">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </div>
+            <h3>Mini Projects</h3>
+            <p>Calculator, Weather App, Todo App, Stopwatch, Clock, Password Generator, QR Generator, Quiz App, Notes App.</p>
+            <span class="category-count">9 items</span>
+          </article>
+
+          <!-- CSS Animations -->
+          <article class="category-card searchable" data-keywords="css animations hover effects card loading button text gradient">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3>CSS Animations</h3>
+            <p>Hover Effects, Card Animations, Loading Animations, Button Effects, Text Effects, and Gradient Animations.</p>
+            <span class="category-count">6 items</span>
+          </article>
+
+          <!-- JavaScript Utilities -->
+          <article class="category-card searchable" data-keywords="javascript utilities password generator color uuid random quote countdown timer">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <h3>JavaScript Utilities</h3>
+            <p>Random Password Generator, Color Generator, UUID Generator, Random Quote, and Countdown Timer.</p>
+            <span class="category-count">5 items</span>
+          </article>
+
+          <!-- Code Snippets -->
+          <article class="category-card searchable" data-keywords="code snippets html css javascript copy paste reusable">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Code Snippets</h3>
+            <p>Copy-ready HTML, CSS, and JavaScript snippets with descriptions and one-click copy.</p>
+            <span class="category-count">6 snippets</span>
+          </article>
+
+          <!-- Learning Resources -->
+          <article class="category-card searchable" data-keywords="learning resources html css javascript git github documentation tutorials">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </div>
+            <h3>Learning Resources</h3>
+            <p>Curated links for HTML, CSS, JavaScript, Git, and GitHub — from beginner to advanced.</p>
+            <span class="category-count">6 resources</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Latest Additions
+         ============================================ -->
+    <section class="section searchable-section" id="latest">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">What's New</span>
+          <h2>Latest Additions</h2>
+          <p>The newest components, projects, and utilities added to the collection.</p>
+        </div>
+
+        <div class="latest-grid">
+          <!-- Item 1 -->
+          <article class="item-card searchable" data-keywords="glassmorphism card ui component blur effect">
+            <div class="item-card-header">
+              <span class="item-tag">UI Component</span>
+              <span class="item-date">New</span>
+            </div>
+            <h3>Glassmorphism Card</h3>
+            <p>A translucent card with frosted-glass blur, subtle border, and smooth hover lift effect.</p>
+          </article>
+          <!-- Item 2 -->
+          <article class="item-card searchable" data-keywords="calculator app mini project math operations">
+            <div class="item-card-header">
+              <span class="item-tag tag-project">Mini Project</span>
+              <span class="item-date">New</span>
+            </div>
+            <h3>Calculator App</h3>
+            <p>A clean, functional calculator with keyboard support and chained operations.</p>
+          </article>
+          <!-- Item 3 -->
+          <article class="item-card searchable" data-keywords="hover card effect css animation transform scale">
+            <div class="item-card-header">
+              <span class="item-tag tag-animation">CSS Animation</span>
+              <span class="item-date">New</span>
+            </div>
+            <h3>Hover Card Effect</h3>
+            <p>Smooth scale and shadow transition on hover, perfect for interactive grids and galleries.</p>
+          </article>
+          <!-- Item 4 -->
+          <article class="item-card searchable" data-keywords="password generator javascript utility random secure">
+            <div class="item-card-header">
+              <span class="item-tag tag-utility">JS Utility</span>
+              <span class="item-date">New</span>
+            </div>
+            <h3>Password Generator</h3>
+            <p>Generate strong, customisable passwords with configurable length, symbols, and character sets.</p>
+          </article>
+          <!-- Item 5 -->
+          <article class="item-card searchable" data-keywords="todo app mini project task management list">
+            <div class="item-card-header">
+              <span class="item-tag tag-project">Mini Project</span>
+              <span class="item-date">New</span>
+            </div>
+            <h3>Todo App</h3>
+            <p>A minimal task manager with add, complete, and delete actions, persisted via localStorage.</p>
+          </article>
+          <!-- Item 6 -->
+          <article class="item-card searchable" data-keywords="loading spinner css animation keyframes rotate">
+            <div class="item-card-header">
+              <span class="item-tag tag-animation">CSS Animation</span>
+              <span class="item-date">New</span>
+            </div>
+            <h3>Loading Spinner</h3>
+            <p>A lightweight, pure-CSS animated spinner that works in any container and adapts to its size.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Code Snippets
+         ============================================ -->
+    <section class="section searchable-section" id="snippets">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Copy &amp; Paste</span>
+          <h2>Code Snippets</h2>
+          <p>Useful, real-world snippets you can drop into any project.</p>
+        </div>
+
+        <div class="snippets-grid">
+          <!-- Snippet 1 -->
+          <article class="snippet-card searchable" data-keywords="css flexbox center layout vertical horizontal">
+            <div class="snippet-header">
+              <h3>Flexbox Centering <span class="snippet-lang">CSS</span></h3>
+              <button class="copy-btn" aria-label="Copy snippet">Copy</button>
+            </div>
+            <p class="snippet-description">Center any element both vertically and horizontally inside its parent.</p>
+            <pre><code>.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}</code></pre>
+          </article>
+
+          <!-- Snippet 2 -->
+          <article class="snippet-card searchable" data-keywords="css grid responsive auto-fit minmax layout columns">
+            <div class="snippet-header">
+              <h3>Responsive Grid <span class="snippet-lang">CSS</span></h3>
+              <button class="copy-btn" aria-label="Copy snippet">Copy</button>
+            </div>
+            <p class="snippet-description">A responsive grid that auto-fits columns with a minimum width of 280px.</p>
+            <pre><code>.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}</code></pre>
+          </article>
+
+          <!-- Snippet 3 -->
+          <article class="snippet-card searchable" data-keywords="javascript debounce function performance optimization input">
+            <div class="snippet-header">
+              <h3>Debounce Function <span class="snippet-lang">JS</span></h3>
+              <button class="copy-btn" aria-label="Copy snippet">Copy</button>
+            </div>
+            <p class="snippet-description">Delay function execution until a pause in rapid calls — great for search inputs.</p>
+            <pre><code>function debounce(fn, delay = 300) {
+  let timer;
+  return (...args) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn(...args), delay);
+  };
+}</code></pre>
+          </article>
+
+          <!-- Snippet 4 -->
+          <article class="snippet-card searchable" data-keywords="javascript fetch api async await http request json wrapper">
+            <div class="snippet-header">
+              <h3>Fetch Wrapper <span class="snippet-lang">JS</span></h3>
+              <button class="copy-btn" aria-label="Copy snippet">Copy</button>
+            </div>
+            <p class="snippet-description">A slim async wrapper around fetch with automatic JSON parsing and error handling.</p>
+            <pre><code>async function fetchJSON(url, options = {}) {
+  const res = await fetch(url, {
+    headers: { 'Content-Type': 'application/json' },
+    ...options,
+  });
+  if (!res.ok) throw new Error(res.statusText);
+  return res.json();
+}</code></pre>
+          </article>
+
+          <!-- Snippet 5 -->
+          <article class="snippet-card searchable" data-keywords="html css custom checkbox toggle styled accessible">
+            <div class="snippet-header">
+              <h3>Custom Checkbox <span class="snippet-lang">HTML / CSS</span></h3>
+              <button class="copy-btn" aria-label="Copy snippet">Copy</button>
+            </div>
+            <p class="snippet-description">A styled, accessible checkbox replacement using only HTML and CSS.</p>
+            <pre><code>&lt;label class="checkbox"&gt;
+  &lt;input type="checkbox" /&gt;
+  &lt;span class="checkmark"&gt;&lt;/span&gt;
+  Accept terms
+&lt;/label&gt;
+
+/* CSS */
+.checkbox input { display: none; }
+.checkmark {
+  width: 20px; height: 20px;
+  border: 2px solid #6366f1;
+  border-radius: 4px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+  position: relative;
+}
+.checkbox input:checked + .checkmark {
+  background: #6366f1;
+}</code></pre>
+          </article>
+
+          <!-- Snippet 6 -->
+          <article class="snippet-card searchable" data-keywords="javascript smooth scroll anchor navigation top offset">
+            <div class="snippet-header">
+              <h3>Smooth Scroll <span class="snippet-lang">JS</span></h3>
+              <button class="copy-btn" aria-label="Copy snippet">Copy</button>
+            </div>
+            <p class="snippet-description">Smoothly scroll to any element by selector with an adjustable header offset.</p>
+            <pre><code>function scrollTo(selector, offset = 80) {
+  const el = document.querySelector(selector);
+  if (!el) return;
+  const top =
+    el.getBoundingClientRect().top
+    + window.pageYOffset
+    - offset;
+  window.scrollTo({ top, behavior: 'smooth' });
+}</code></pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         Learning Resources
+         ============================================ -->
+    <section class="section searchable-section" id="resources">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Keep Learning</span>
+          <h2>Learning Resources</h2>
+          <p>Hand-picked documentation, tutorials, and references for every skill level.</p>
+        </div>
+
+        <div class="resources-grid">
+          <!-- Resource 1 -->
+          <article class="resource-card searchable" data-keywords="html documentation mdn mozilla reference beginner">
+            <span class="resource-tag">HTML</span>
+            <h3>MDN Web Docs — HTML</h3>
+            <p>The definitive reference for HTML elements, attributes, and best practices by Mozilla.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="resource-link">Visit Resource →</a>
+          </article>
+          <!-- Resource 2 -->
+          <article class="resource-card searchable" data-keywords="css tricks tutorials guides flexbox grid layout">
+            <span class="resource-tag">CSS</span>
+            <h3>CSS-Tricks</h3>
+            <p>In-depth articles, guides, and visual references for modern CSS techniques and layouts.</p>
+            <a href="https://css-tricks.com" target="_blank" rel="noopener noreferrer" class="resource-link">Visit Resource →</a>
+          </article>
+          <!-- Resource 3 -->
+          <article class="resource-card searchable" data-keywords="javascript tutorial modern es6 async promises reference">
+            <span class="resource-tag">JavaScript</span>
+            <h3>JavaScript.info</h3>
+            <p>A comprehensive, modern JavaScript tutorial from the basics to advanced topics and beyond.</p>
+            <a href="https://javascript.info" target="_blank" rel="noopener noreferrer" class="resource-link">Visit Resource →</a>
+          </article>
+          <!-- Resource 4 -->
+          <article class="resource-card searchable" data-keywords="git version control commands branching merging documentation">
+            <span class="resource-tag">Git</span>
+            <h3>Pro Git Book</h3>
+            <p>The official, free book covering everything from basic commits to advanced branching strategies.</p>
+            <a href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener noreferrer" class="resource-link">Visit Resource →</a>
+          </article>
+          <!-- Resource 5 -->
+          <article class="resource-card searchable" data-keywords="github docs repositories pull requests actions collaboration">
+            <span class="resource-tag">GitHub</span>
+            <h3>GitHub Docs</h3>
+            <p>Official guides on repositories, pull requests, issues, GitHub Actions, and collaboration workflows.</p>
+            <a href="https://docs.github.com" target="_blank" rel="noopener noreferrer" class="resource-link">Visit Resource →</a>
+          </article>
+          <!-- Resource 6 -->
+          <article class="resource-card searchable" data-keywords="css mdn documentation selectors properties values reference">
+            <span class="resource-tag">CSS</span>
+            <h3>MDN Web Docs — CSS</h3>
+            <p>Complete CSS reference including selectors, properties, media queries, and browser compatibility.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="resource-link">Visit Resource →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         No Results (shown by Search module)
+         ============================================ -->
+    <div class="no-results" id="noResults">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+      <h3>No results found</h3>
+      <p>Try a different search term or browse the categories above.</p>
+    </div>
+
+    <!-- ============================================
+         About Section
+         ============================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About</span>
+          <h2>What is CodeCanvas?</h2>
+        </div>
+
+        <div class="about-content">
+          <p>
+            CodeCanvas is an open-source, ever-growing collection of frontend resources built
+            with pure HTML, CSS, and JavaScript. It's designed for developers who want
+            production-ready components, practical mini projects, and clean code
+            they can learn from and reuse.
+          </p>
+          <p>
+            Whether you're a beginner exploring web development or an experienced
+            engineer looking for quick, copy-paste solutions — CodeCanvas has
+            something for you. Every resource is modular, well-documented, and
+            free to use under the MIT License.
+          </p>
+
+          <div class="about-actions">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub
+            </a>
+            <a href="#categories" class="btn btn-secondary btn-lg">Explore Resources</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       Footer
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#top" class="logo" aria-label="CodeCanvas Home">
+            <span class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </span>
+            CodeCanvas
+          </a>
+          <p>An open-source frontend toolkit for developers who love clean code and beautiful design.</p>
+        </div>
+
+        <!-- Links: Resources -->
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#categories">Components</a></li>
+            <li><a href="#snippets">Snippets</a></li>
+            <li><a href="#resources">Learning</a></li>
+            <li><a href="#latest">Latest</a></li>
+          </ul>
+        </div>
+
+        <!-- Links: Community -->
+        <div class="footer-links">
+          <h4>Community</h4>
+          <ul>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+            <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+
+        <!-- Links: Legal -->
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">MIT License</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CodeCanvas. Released under the MIT License.</p>
+        <div class="footer-bottom-links">
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       Scripts (order matters: theme → search → app)
+       ============================================ -->
+  <script src="js/theme.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
